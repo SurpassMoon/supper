@@ -1,0 +1,8 @@
+{
+  "description": "好好吃饭 · 微信原生小程序原型",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "supper",
+  "setting": { "es6": true, "postcss": true, "minified": true }
+}

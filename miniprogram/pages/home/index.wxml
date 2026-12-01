@@ -1,0 +1,20 @@
+<view class="page">
+  <view class="row"><view class="eyebrow">A LITTLE KITCHEN</view><text class="muted">{{date}}</text></view>
+  <view class="title"><view>好好吃饭，</view><view>从今天开始。</view></view>
+  <view class="subtitle">把一日三餐，过成喜欢的样子。</view>
+  <view class="hero">
+    <view class="hero-label">今晚，回家吃饭</view>
+    <view class="hero-art">🥬 <text>🍲</text> 🥕</view>
+    <view class="hero-title">厨房里的小幸福</view>
+    <view class="hero-copy">{{total}} 道菜谱，总有一道合你胃口。</view>
+    <button class="primary full" bindtap="browse">去找一道想吃的菜 →</button>
+  </view>
+  <view class="card row menu-shortcut" bindtap="plan"><view><view class="dish-name">我的今日菜单</view><view class="muted">{{count ? '已经安排了 ' + count + ' 道菜' : '还没想好？帮你搭配一桌'}}</view></view><text>↗</text></view>
+  <view class="row section"><text>给你一点灵感</text><text class="muted">每天换个好味道</text></view>
+  <view class="card dish" wx:for="{{featured}}" wx:key="id">
+    <view class="dish-art" bindtap="detail" data-id="{{item.id}}">{{item.emoji}}</view>
+    <view class="dish-info" bindtap="detail" data-id="{{item.id}}"><view class="dish-name">{{item.name}}</view><text class="tag">{{item.categoryName}}</text><text class="muted">{{item.kcal}} 千卡/份</text></view>
+    <button class="secondary small" bindtap="add" data-id="{{item.id}}">＋</button>
+  </view>
+  <view class="footer-note"><view>菜谱数据来自 EveryDay_Food · 本地保存</view><view>营养数据仅作参考，部分为估算值</view></view>
+</view>

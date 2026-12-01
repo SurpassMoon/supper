@@ -1,0 +1,3 @@
+.hint { margin-top: 20rpx; font-size: 22rpx; }
+.operations { margin-top: 22rpx; padding-top: 20rpx; border-top: 1rpx solid #eeeee4; }
+.total { margin-top: 28rpx; }

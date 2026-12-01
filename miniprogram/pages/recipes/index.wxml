@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="eyebrow">RECIPE COLLECTION</view><view class="title">今天想吃什么？</view>
+  <view class="subtitle">搜菜名，也可以搜冰箱里现有的食材。</view>
+  <input class="search" value="{{query}}" bindinput="input" placeholder="搜索菜名 / 食材，例如：鸡肉 土豆" confirm-type="search" bindconfirm="filter" maxlength="80"/>
+  <view class="chips"><view wx:for="{{categories}}" wx:key="key" class="chip {{category === item.key ? 'active' : ''}}" data-key="{{item.key}}" bindtap="category">{{item.name}}</view></view>
+  <view class="muted result-count">找到 {{total}} 道好味道</view>
+  <view wx:for="{{results}}" wx:key="id" class="card dish">
+    <view class="dish-art" bindtap="detail" data-id="{{item.id}}">{{item.emoji}}</view>
+    <view class="dish-info" bindtap="detail" data-id="{{item.id}}"><view class="dish-name">{{item.name}}</view><text class="tag">{{item.categoryName}}</text><view class="muted">{{item.kcal}} 千卡 / 原配方份</view></view>
+    <button class="secondary small" bindtap="add" data-id="{{item.id}}">＋</button>
+  </view>
+  <view wx:if="{{!total}}" class="empty"><view class="empty-icon">🥦</view><view>还没找到这道菜</view><view class="subtitle">换个食材或分类试试看。</view></view>
+  <view wx:else class="muted end">{{more ? '继续下滑，发现更多' : '好味道都在这里了'}}</view>
+</view>

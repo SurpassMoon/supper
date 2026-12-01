@@ -1,0 +1,8 @@
+.hero { background: #e8eddf; border-radius: 36rpx; padding: 32rpx; overflow: hidden; margin-bottom: 24rpx; }
+.hero-label { font-size: 22rpx; color: #6d8062; }
+.hero-art { text-align: center; font-size: 70rpx; padding: 22rpx 0; }
+.hero-art text { font-size: 130rpx; margin: 0 16rpx; }
+.hero-title { font-size: 38rpx; font-weight: 600; }
+.hero-copy { font-size: 24rpx; color: #77836e; margin-top: 14rpx; }
+.menu-shortcut { margin-top: 24rpx; }
+.footer-note { text-align: center; color: #979b8c; font-size: 21rpx; line-height: 1.9; margin-top: 40rpx; }

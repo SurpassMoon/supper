@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="eyebrow">TODAY'S MENU</view><view class="title">把三餐安排好。</view><view class="subtitle">自己挑喜欢的，或让今天多一点惊喜。</view>
+  <view class="card row"><view><view class="dish-name">今天几个人吃？</view><view class="muted">每人按 1 原配方份估算</view></view><view class="counter"><button data-delta="-1" bindtap="people" disabled="{{people <= 1}}">−</button><text>{{people}}</text><button data-delta="1" bindtap="people" disabled="{{people >= 6}}">＋</button></view></view>
+  <button class="primary full" bindtap="generate">✦ {{count ? '换一份三餐搭配' : '帮我搭配今日三餐'}}</button>
+  <view class="muted hint">按餐次随机搭配：早餐 1 道，午晚餐各 2 道。可自行换菜。</view>
+  <view wx:for="{{sections}}" wx:key="key" wx:for-item="section">
+    <view class="row section"><text>{{section.name}}</text><text class="muted">{{section.meals.length}} 道菜</text></view>
+    <view class="card" wx:for="{{section.meals}}" wx:key="id">
+      <view class="dish" data-id="{{item.id}}" bindtap="detail"><view class="dish-art">{{item.emoji}}</view><view class="dish-info"><view class="dish-name">{{item.name}}</view><text class="muted">{{people}} 原配方份 · {{item.kcal * people}} 千卡</text></view></view>
+      <view class="row operations"><button class="quiet small" bindtap="remove" data-id="{{item.id}}" data-slot="{{section.key}}">移除</button><button class="secondary small" bindtap="replace" data-id="{{item.id}}" data-slot="{{section.key}}">换一道 ↻</button></view>
+    </view>
+    <view wx:if="{{!section.meals.length}}" class="card muted" bindtap="browse">＋ 给{{section.name}}加一道喜欢的菜</view>
+  </view>
+  <button class="secondary full" bindtap="browse">＋ 继续挑菜</button>
+  <view wx:if="{{count}}"><view class="card total"><view class="row"><text>共 {{count}} 道菜 · {{people}} 人份</text><text>{{kcal}} 千卡</text></view><view class="muted hint">以上为整份菜单的估算热量，不代表每日营养建议。</view><button class="primary full" bindtap="shopping">查看买菜清单 →</button></view><button class="quiet full" bindtap="clear">清空菜单</button></view>
+</view>

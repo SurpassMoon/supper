@@ -1,0 +1,9 @@
+.cover { text-align: center; font-size: 170rpx; padding: 35rpx; background: #e8eddf; border-radius: 34rpx; }
+.recipe-title { font-size: 44rpx; }
+.nutrition { text-align: center; font-size: 21rpx; color: #838c79; }
+.nutrition text { display: block; font-size: 32rpx; color: #365d45; font-weight: 600; margin-bottom: 10rpx; }
+.ingredient { padding: 18rpx 0; border-bottom: 1rpx solid #eeeee4; line-height: 1.6; }
+.ingredient:last-child { border-bottom: 0; }
+.step { display: flex; gap: 20rpx; padding: 20rpx 0; }
+.step-number { width: 44rpx; height: 44rpx; flex-shrink: 0; border-radius: 50%; background: #e9eedf; color: #365d45; text-align: center; line-height: 44rpx; font-size: 24rpx; }
+.step-text { line-height: 1.9; font-size: 27rpx; }
