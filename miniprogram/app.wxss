@@ -1,4 +1,4 @@
-page { background: #f8f6ef; color: #29392e; font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 28rpx; }
+page { background: #f7f1e5; color: #263d31; font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 28rpx; }
 view, button, input { box-sizing: border-box; }
 button { margin: 0; font-size: 26rpx; border-radius: 22rpx; line-height: 1.4; padding: 24rpx; }
 button::after { border: none; }
@@ -6,19 +6,19 @@ button[disabled] { opacity: .4; }
 .page { padding: 30rpx 32rpx calc(48rpx + env(safe-area-inset-bottom)); }
 .eyebrow { font-size: 20rpx; letter-spacing: 5rpx; color: #7b876f; margin-bottom: 14rpx; }
 .title { font-size: 52rpx; font-weight: 700; letter-spacing: -2rpx; }
-.subtitle { color: #7c8274; line-height: 1.8; margin: 16rpx 0 30rpx; font-size: 25rpx; }
+.subtitle { color: #5f6758; line-height: 1.8; margin: 16rpx 0 30rpx; font-size: 25rpx; }
 .row { display: flex; align-items: center; justify-content: space-between; gap: 16rpx; }
 .section { font-size: 32rpx; font-weight: 600; margin: 36rpx 0 22rpx; }
-.card { background: #fffef9; border: 1rpx solid #e9e9dd; border-radius: 28rpx; padding: 28rpx; margin-bottom: 20rpx; }
-.primary { background: #365d45; color: white; }
-.secondary { background: #e9eedf; color: #365d45; }
+.card { background: #fffbf2; border: 1rpx solid #dfd3bf; border-radius: 28rpx; padding: 28rpx; margin-bottom: 20rpx; }
+.primary { background: #9b3e2c; color: white; }
+.secondary { background: #eee5d1; color: #9b3e2c; }
 .quiet { background: transparent; color: #71816a; padding: 16rpx; }
 .small { font-size: 23rpx; padding: 16rpx 24rpx; }
-.muted { color: #8b9083; font-size: 24rpx; line-height: 1.7; }
+.muted { color: #636c5d; font-size: 24rpx; line-height: 1.7; }
 .tag { display: inline-block; color: #71816a; background: #eff1e7; border-radius: 10rpx; padding: 6rpx 12rpx; font-size: 20rpx; margin-right: 10rpx; }
 .chips { display: flex; flex-wrap: wrap; gap: 14rpx; margin: 24rpx 0; }
 .chip { background: #eeeee4; border-radius: 999rpx; padding: 16rpx 27rpx; font-size: 24rpx; }
-.chip.active { background: #365d45; color: #fff; }
+.chip.active { background: #9b3e2c; color: #fff; }
 .dish { display: flex; align-items: center; gap: 22rpx; }
 .dish-art { width: 112rpx; height: 112rpx; flex-shrink: 0; border-radius: 24rpx; background: #f1eddf; display: flex; align-items: center; justify-content: center; font-size: 60rpx; }
 .dish-info { flex: 1; min-width: 0; }
@@ -29,3 +29,9 @@ button[disabled] { opacity: .4; }
 .divider { height: 1rpx; background: #eeeee4; margin: 24rpx 0; }
 .counter { display: flex; align-items: center; gap: 22rpx; }
 .counter button { padding: 10rpx 23rpx; font-size: 30rpx; background: #eeeee4; }
+
+.title, .section { font-family: "Songti SC", "Noto Serif CJK SC", serif; }
+.card { border-radius: 18rpx; }
+.hero-icon { width: 146rpx; height: 146rpx; display: block; margin: auto; }
+.empty-art { width: 84rpx; height: 84rpx; display: block; margin: auto; }
+.action-icon { width: 32rpx; height: 32rpx; display: block; }

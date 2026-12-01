@@ -12,7 +12,7 @@ function walk(dir) {
     if (file.endsWith('.json')) JSON.parse(content)
     if (file.endsWith('.js')) { new vm.Script(content, { filename: file }); scripts++ }
     if (file.endsWith('.wxml')) {
-      const allowed = new Set(['view', 'text', 'button', 'input', 'block', 'progress'])
+      const allowed = new Set(['view', 'text', 'button', 'input', 'block', 'progress', 'image'])
       const template = content.replace(/{{[\s\S]*?}}/g, 'expression')
       const stack = []
       for (const match of template.matchAll(/<(\/?)([a-z][a-z-]*)\b([^>]*?)>/g)) {

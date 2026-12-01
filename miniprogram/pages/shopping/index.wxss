@@ -2,7 +2,7 @@ progress { margin: 28rpx 0 20rpx; }
 .note { font-size: 22rpx; margin: 26rpx 0; }
 .shopping-item { display: flex; align-items: center; gap: 20rpx; }
 .check { width: 42rpx; height: 42rpx; flex-shrink: 0; border: 2rpx solid #bdc9b2; border-radius: 50%; text-align: center; line-height: 38rpx; color: white; }
-.done .check { background: #365d45; border-color: #365d45; }
+.done .check { background: #9b3e2c; border-color: #9b3e2c; }
 .done .item-name { text-decoration: line-through; color: #979e90; }
 .done { background: #f0f2e9; }
 .item-name { font-size: 27rpx; flex: 1; }

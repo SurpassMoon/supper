@@ -7,8 +7,8 @@
   <view wx:for="{{results}}" wx:key="id" class="card dish">
     <view class="dish-art" bindtap="detail" data-id="{{item.id}}">{{item.emoji}}</view>
     <view class="dish-info" bindtap="detail" data-id="{{item.id}}"><view class="dish-name">{{item.name}}</view><text class="tag">{{item.categoryName}}</text><view class="muted">{{item.kcal}} 千卡 / 原配方份</view></view>
-    <button class="secondary small" bindtap="add" data-id="{{item.id}}">＋</button>
+    <button class="secondary small" bindtap="add" data-id="{{item.id}}" aria-label="加入菜单"><image class="action-icon" src="/assets/icons/plus.png" mode="aspectFit"/></button>
   </view>
-  <view wx:if="{{!total}}" class="empty"><view class="empty-icon">🥦</view><view>还没找到这道菜</view><view class="subtitle">换个食材或分类试试看。</view></view>
+  <view wx:if="{{!total}}" class="empty"><view class="empty-icon"><image class="empty-art" src="/assets/icons/leaf.png" mode="aspectFit"/></view><view>还没找到这道菜</view><view class="subtitle">换个食材或分类试试看。</view></view>
   <view wx:else class="muted end">{{more ? '继续下滑，发现更多' : '好味道都在这里了'}}</view>
 </view>
